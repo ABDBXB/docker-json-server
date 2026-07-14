@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  json-server:
+    build: .
+    container_name: json-server-api
+    ports:
+      - "8283:3000"  # Maps your custom port 8283 to the container's 3000
+    volumes:
+      # Mounts the local "./db" folder to "/data" in the container. 
+      # This is cross-platform and works out-of-the-box on Windows/macOS/Linux!
+      - ./db:/data
+    restart: always

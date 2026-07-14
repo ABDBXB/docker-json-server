@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "firstName": "Raghav",
+      "lastName": "Pal",
+      "subjectId": 1
+    },
+    {
+      "id": 2,
+      "firstName": "Sarah",
+      "lastName": "Palin",
+      "subjectId": 2
+      
+    }
+  ],
+  "subjects": [
+    {
+      "id": 1,
+      "name": "Automation"
+    },
+    {
+      "id": 2,
+      "name": "DevOps"
+    }
+  ]
+}
